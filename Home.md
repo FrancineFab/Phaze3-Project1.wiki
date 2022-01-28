@@ -1,0 +1,3 @@
+Welcome to the Phaze3-Project1 wiki!
+This is for my website portfolio and it is still being set up.
+Change is coming soon...
